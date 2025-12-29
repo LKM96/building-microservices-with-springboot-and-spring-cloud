@@ -32,7 +32,7 @@ public class EmployeeController {
 	}
 	
 	@GetMapping("{id}")
-	public ResponseEntity<APIResponseDto> getEmployeeById(@PathVariable("id") Long id){
+	public ResponseEntity<APIResponseDto> getEmployeeById(@PathVariable Long id){
 		APIResponseDto employeeDto = employeeService.getEmployeeById(id);
 		return new ResponseEntity<>(employeeDto, HttpStatus.OK);	
 	}
