@@ -9,7 +9,6 @@ import com.lkmtech.employee_service.dto.DepartmentDto;
 
 @FeignClient(
         name = "DEPARTMENT-SERVICE",
-        url = "http://localhost:8080", // remove url if using Eureka
         path = "/api/departments"
 )
 public interface DepartmentClient {
