@@ -1,5 +1,27 @@
-{"properties": [{
-  "name": "eureka.instance.client.serverUrl.defaultZone",
-  "type": "java.lang.String",
-  "description": "A description for 'eureka.instance.client.serverUrl.defaultZone'"
-}]}
+{"properties": [
+  {
+    "name": "eureka.instance.client.serverUrl.defaultZone",
+    "type": "java.lang.String",
+    "description": "A description for 'eureka.instance.client.serverUrl.defaultZone'"
+  },
+  {
+    "name": "spring.rabbitmq.password",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.rabbitmq.password'"
+  },
+  {
+    "name": "spring.sleuth.sampler.probability",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.sleuth.sampler.probability'"
+  },
+  {
+    "name": "spring.zipkin.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.zipkin.base-url'"
+  },
+  {
+    "name": "management.endpoint.busrefresh.enabled",
+    "type": "java.lang.String",
+    "description": "A description for 'management.endpoint.busrefresh.enabled'"
+  }
+]}
